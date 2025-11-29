@@ -1,0 +1,14 @@
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\bin\Debug\net8.0\UserLogs.exe
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\bin\Debug\net8.0\UserLogs.deps.json
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\bin\Debug\net8.0\UserLogs.runtimeconfig.json
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\bin\Debug\net8.0\UserLogs.dll
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\bin\Debug\net8.0\UserLogs.pdb
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.AssemblyInfoInputs.cache
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.AssemblyInfo.cs
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.csproj.CoreCompileInputs.cache
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.dll
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\refint\UserLogs.dll
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.pdb
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\UserLogs.genruntimeconfig.cache
+C:\Users\rashided\Desktop\ConsoleApp13\UserLogs\obj\Debug\net8.0\ref\UserLogs.dll
