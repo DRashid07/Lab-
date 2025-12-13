@@ -1,0 +1,139 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "ClassLibrary1.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "ClassLibrary1.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ClassLibrary1.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ClassLibrary1.Application.dll": {}
+        }
+      },
+      "ClassLibrary1.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/ClassLibrary1.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ClassLibrary1.Domain.dll": {}
+        }
+      },
+      "ConsoleApp1.API/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "ClassLibrary1.Application": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ConsoleApp1.API.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ConsoleApp1.API.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClassLibrary1.Application/1.0.0": {
+      "type": "project",
+      "path": "../ClassLibrary1.Application/ClassLibrary1.Application.csproj",
+      "msbuildProject": "../ClassLibrary1.Application/ClassLibrary1.Application.csproj"
+    },
+    "ClassLibrary1.Domain/1.0.0": {
+      "type": "project",
+      "path": "../ClassLibrary1.Domain/ClassLibrary1.Domain.csproj",
+      "msbuildProject": "../ClassLibrary1.Domain/ClassLibrary1.Domain.csproj"
+    },
+    "ConsoleApp1.API/1.0.0": {
+      "type": "project",
+      "path": "../ConsoleApp1.API/ConsoleApp1.API.csproj",
+      "msbuildProject": "../ConsoleApp1.API/ConsoleApp1.API.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "ConsoleApp1.API >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\rashided\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Infrastructure\\ClassLibrary1.Infrastructure.csproj",
+      "projectName": "ClassLibrary1.Infrastructure",
+      "projectPath": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Infrastructure\\ClassLibrary1.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\rashided\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\rashided\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\rashided\\Desktop\\New MiniApp\\ConsoleApp1.API\\ConsoleApp1.API.csproj": {
+              "projectPath": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ConsoleApp1.API\\ConsoleApp1.API.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

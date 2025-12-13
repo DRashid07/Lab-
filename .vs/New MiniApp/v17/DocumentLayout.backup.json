@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rashided\\Desktop\\New MiniApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{974009AD-0E88-4FF7-8281-D243E5159643}|ClassLibrary1.Application\\ClassLibrary1.Application.csproj|c:\\users\\rashided\\desktop\\new miniapp\\classlibrary1.application\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974009AD-0E88-4FF7-8281-D243E5159643}|ClassLibrary1.Application\\ClassLibrary1.Application.csproj|solutionrelative:classlibrary1.application\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B60CDB-8268-43C2-9B79-CCBC3A865B07}|ClassLibrary1.Domain\\ClassLibrary1.Domain.csproj|c:\\users\\rashided\\desktop\\new miniapp\\classlibrary1.domain\\entities\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B60CDB-8268-43C2-9B79-CCBC3A865B07}|ClassLibrary1.Domain\\ClassLibrary1.Domain.csproj|solutionrelative:classlibrary1.domain\\entities\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE111B6-6A90-4E24-995F-3B52178C70D9}|ConsoleApp1.API\\ConsoleApp1.API.csproj|c:\\users\\rashided\\desktop\\new miniapp\\consoleapp1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE111B6-6A90-4E24-995F-3B52178C70D9}|ConsoleApp1.API\\ConsoleApp1.API.csproj|solutionrelative:consoleapp1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974009AD-0E88-4FF7-8281-D243E5159643}|ClassLibrary1.Application\\ClassLibrary1.Application.csproj|c:\\users\\rashided\\desktop\\new miniapp\\classlibrary1.application\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974009AD-0E88-4FF7-8281-D243E5159643}|ClassLibrary1.Application\\ClassLibrary1.Application.csproj|solutionrelative:classlibrary1.application\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B60CDB-8268-43C2-9B79-CCBC3A865B07}|ClassLibrary1.Domain\\ClassLibrary1.Domain.csproj|c:\\users\\rashided\\desktop\\new miniapp\\classlibrary1.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B60CDB-8268-43C2-9B79-CCBC3A865B07}|ClassLibrary1.Domain\\ClassLibrary1.Domain.csproj|solutionrelative:classlibrary1.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB600740-1EC3-443C-85C0-D5BBCDFB6634}|ClassLibrary1.Infrastructure\\ClassLibrary1.Infrastructure.csproj|c:\\users\\rashided\\desktop\\new miniapp\\classlibrary1.infrastructure\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB600740-1EC3-443C-85C0-D5BBCDFB6634}|ClassLibrary1.Infrastructure\\ClassLibrary1.Infrastructure.csproj|solutionrelative:classlibrary1.infrastructure\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Infrastructure\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1.Infrastructure\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Infrastructure\\StudentRepository.cs",
+              "RelativeToolTip": "ClassLibrary1.Infrastructure\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:59:11.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1.Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "ClassLibrary1.Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:51:10.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Application\\IStudentService.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1.Application\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Application\\IStudentService.cs",
+              "RelativeToolTip": "ClassLibrary1.Application\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:54:59.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Domain\\Entities\\Assignment.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1.Domain\\Entities\\Assignment.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Domain\\Entities\\Assignment.cs",
+              "RelativeToolTip": "ClassLibrary1.Domain\\Entities\\Assignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:00:00.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Application\\StudentService.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1.Application\\StudentService.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ClassLibrary1.Application\\StudentService.cs",
+              "RelativeToolTip": "ClassLibrary1.Application\\StudentService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:50:44.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ConsoleApp1.API\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1.API\\Program.cs",
+              "ToolTip": "C:\\Users\\rashided\\Desktop\\New MiniApp\\ConsoleApp1.API\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1.API\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T06:41:33.915Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

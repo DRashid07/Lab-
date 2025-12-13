@@ -1,0 +1,11 @@
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\bin\Debug\net8.0\ClassLibrary1.Domain.deps.json
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\bin\Debug\net8.0\ClassLibrary1.Domain.dll
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\bin\Debug\net8.0\ClassLibrary1.Domain.pdb
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.AssemblyInfoInputs.cache
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.AssemblyInfo.cs
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.dll
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\refint\ClassLibrary1.Domain.dll
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ClassLibrary1.Domain.pdb
+C:\Users\rashided\Desktop\New MiniApp\ClassLibrary1.Domain\obj\Debug\net8.0\ref\ClassLibrary1.Domain.dll
